@@ -10,7 +10,6 @@ Cada equipe será responsável por explorar e analisar os dados provenientes da 
 
 Essa análise será fundamental para entender os efeitos sociais do PROUNI e fornecer sugestões valiosas para aprimorar as políticas educacionais no Brasil. 🇧🇷✨
 
-----------------------------------------ORGANIZACAO------------------------------------------------------ 
 ## 📂 Estrutura de Diretórios do Projeto: `PROJETO_FINAL_CODIGOSAMANHA`
 
 ```plaintext
@@ -80,13 +79,6 @@ class ConectDatabase:
 
 ## ✨ Conclusão
 Este projeto traz à tona o **potencial dos dados educacionais** 📊 para **analisar políticas públicas** e impactar positivamente a sociedade! 🚀 A estrutura bem organizada e o uso de boas práticas no desenvolvimento tornam este sistema robusto e pronto para crescer! 💪
-Aqui está o seu **Model-Driven (MD)** estruturado no formato **Markdown**:
-
----------------------------------------ESTRUTURA DO BANCO DE DADOS-------------------------------------- 
-
- Representa a estrutura do banco de dados e seus relacionamentos com foco em entidades, atributos e lógica.
-
----
 
 ## 1️⃣ **Entidade: Instituicoes**
 
@@ -204,7 +196,6 @@ Os relacionamentos devem estar alinhados conforme as regras definidas acima.
 
 Facilitar o desenvolvimento e implementação por meio da definição clara das estruturas e relacionamentos no banco de dados, garantindo que as entidades sejam bem relacionadas e otimizando consultas e operações no sistema.
 
----------------------------------------BANCO DE DADOS COM PSYCOPG2-------------------------------------- 
 ### Explicação do Código: Como Conectar e Operar em um Banco de Dados PostgreSQL com `psycopg2` 🐘
 
 O código apresentado é um exemplo prático de como realizar operações em um banco de dados PostgreSQL utilizando o Python e a biblioteca **`psycopg2`**. Ele é estruturado para ser modular, reutilizável e seguro. Abaixo está uma explicação detalhada dos principais componentes:
@@ -309,7 +300,7 @@ Este código é uma solução robusta e reutilizável para interagir com bancos 
 - Flexível: pode ser facilmente expandido para incluir operações adicionais, como `UPDATE` e `DELETE`.
 
 Você pode usar este padrão para criar aplicações que precisem de interações frequentes com o banco de dados, como sistemas de cadastro, dashboards de relatórios ou APIs que consultem informações em tempo real. 🎉
----------------------------------------CODIGO EM PYTHON------------------------------------------------- 
+
 ### Explicação Detalhada do Código: Conectando Dados da API com Banco de Dados
 
 Este guia explora dois trechos de código integrados: um para conexão com a **API externa** e outro para armazenar dados no **banco de dados**. O script faz uso de práticas modernas, validando dados, evitando duplicações e tratando erros de forma robusta.
